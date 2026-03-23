@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="HashTable/HashTable.csproj" />
+  <Project Path="MyBinaryTreee/MyBinaryTree.csproj" />
+  <Project Path="MyLinkedList/MyLinkedList.csproj" />
+  <Project Path="MyQueue/MyQueue.csproj" />
+  <Project Path="MyStackProj/MyStackProj.csproj" />
+  <Project Path="PostFix/PostFix.csproj" />
+  <Project Path="Test/Test.csproj" />
+</Solution>
